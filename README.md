@@ -18,10 +18,10 @@ I'm a Computer Science student at Bahria University, Islamabad, and a freelance 
 | Project | What it does | Built with |
 |---|---|---|
 | **[Customer Churn Prediction](https://github.com/Shaariff53/Customer-Churn-Prediction-System)** · [Live demo](https://churnpredictor53.streamlit.app) | Compares three models for predicting which customers will leave and serves the best in a dashboard. The telecom model reaches 0.84 ROC-AUC on held-out data. | Python, scikit-learn, XGBoost, Streamlit |
-| **[Smart Email Sorter](https://github.com/Shaariff53/smart-email-sorter)** | Classifies Gmail messages as query, complaint or urgent, then labels them and sends template replies. Team project. | Python, scikit-learn, TF-IDF, Naive Bayes, IMAP |
-| **[POSIX Thread Pool](https://github.com/Shaariff53/posix-thread-pool)** | Reusable thread pool with a bounded queue, dynamic resizing, benchmarks and a live dashboard. Team project. | C11, pthreads, Python |
-| **[Huffman Text Compressor](https://github.com/Shaariff53/Huffman-SMS-Compressor)** | Lossless text compression with a command line, HTTP API and web interface. Team project. | C++17, CMake, JavaScript |
-| **[Image Gallery](https://github.com/Shaariff53/Image-Gallery)** | Responsive gallery with category filters and a keyboard-accessible lightbox. | React, TypeScript, Tailwind CSS |
+| **[Smart Email Sorter](https://github.com/Shaariff53/AI-Email-Classifier-Auto-Responder)** | Classifies Gmail messages as query, complaint or urgent, then labels them and sends template replies. Team project. | Python, scikit-learn, TF-IDF, Naive Bayes, IMAP |
+| **[POSIX Thread Pool](https://github.com/Shaariff53/POSIX-Thread-Pool-Library-C)** | Reusable thread pool with a bounded queue, dynamic resizing, benchmarks and a live dashboard. Team project. | C11, pthreads, Python |
+| **[Huffman Text Compressor](https://github.com/Shaariff53/Huffman-Text-Compression-CPP)** | Lossless text compression with a command line, HTTP API and web interface. Team project. | C++17, CMake, JavaScript |
+| **[Image Gallery](https://github.com/Shaariff53/React-Image-Gallery)** | Responsive gallery with category filters and a keyboard-accessible lightbox. | React, TypeScript, Tailwind CSS |
 
 ## Skills
 
